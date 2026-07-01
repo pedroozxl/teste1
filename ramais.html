@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lista de Ramais - Supermercados Irani</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:url("canvafundo.jpg") no-repeat center center fixed;
+    background-size:cover;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:40px auto;
+    background:rgba(255,255,255,.95);
+    border-radius:10px;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    color:#0c7a35;
+    margin-bottom:25px;
+}
+
+#pesquisa{
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    border:2px solid #0c7a35;
+    border-radius:8px;
+    margin-bottom:25px;
+}
+
+h2{
+    margin-top:30px;
+    margin-bottom:10px;
+    color:#0c7a35;
+    border-left:6px solid #0c7a35;
+    padding-left:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:25px;
+}
+
+th{
+    background:#0c7a35;
+    color:#fff;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#eef9f0;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📞 Lista de Ramais - Matriz</h1>
+
+<input
+    type="text"
+    id="pesquisa"
+    placeholder="🔎 Pesquise por nome, cargo, setor ou ramal..."
+    onkeyup="filtrar()">
+
+
+<div id="lista">
+
+<h2>ADMINISTRATIVO</h2>
+
+<table>
+
+<tr><th>Nome</th><th>Cargo</th><th>Ramal</th></tr>
+
+<tr><td>Junior</td><td>Diretor Comercial</td><td>7081</td></tr>
+<tr><td>Everaldo</td><td>Encarregado</td><td>7004</td></tr>
+<tr><td>Fabio</td><td>Compra</td><td>7086</td></tr>
+<tr><td>Leandro</td><td>Compra</td><td>7085</td></tr>
+<tr><td>Cezar</td><td>Compra</td><td>7084</td></tr>
+<tr><td>Lucas</td><td>Cartazista</td><td>7075</td></tr>
+<tr><td>Marco</td><td>Compra</td><td>7083</td></tr>
+<tr><td>Rodrigo</td><td>Compra</td><td>7088</td></tr>
+<tr><td>Sandra</td><td>CPD</td><td>7031</td></tr>
+<tr><td>Rodrigo Vilela</td><td>Compra</td><td>7087</td></tr>
+<tr><td>Tiago</td><td>Compra</td><td>7089</td></tr>
+<tr><td>Fernando</td><td>Compra</td><td>7090</td></tr>
+<tr><td>Jerverton</td><td>Encarregado</td><td>7036</td></tr>
+<tr><td>Vanessa</td><td>Compra</td><td>7082</td></tr>
+<tr><td>José Bezerra</td><td>Depósito</td><td>7035</td></tr>
+<tr><td>Kelly</td><td>Compra</td><td>7018</td></tr>
+
+</table>
+
+<h2>CONTABILIDADE</h2>
+
+<table>
+
+<tr><th>Nome</th><th>Cargo</th><th>Ramal</th></tr>
+
+<tr><td>Graciela</td><td>Encarregada</td><td>7021</td></tr>
+<tr><td>Isa</td><td>Contabilidade</td><td>7022</td></tr>
+<tr><td>Tais</td><td>Contabilidade</td><td>7024</td></tr>
+<tr><td>Patricia</td><td>Contabilidade</td><td>7023</td></tr>
+<tr><td>Wellington</td><td>Contabilidade</td><td>7026</td></tr>
+
+</table>
+
+<h2>DIRETORIA</h2>
+
+<table>
+
+<tr><th>Nome</th><th>Cargo</th><th>Ramal</th></tr>
+
+<tr><td>Daniel</td><td>Proprietário</td><td>7071</td></tr>
+<tr><td>Genésio</td><td>Proprietário</td><td>7073</td></tr>
+
+</table>
+
+<h2>MANUTENÇÃO</h2>
+
+<table>
+
+<tr><th>Nome</th><th>Cargo</th><th>Ramal</th></tr>
+
+<tr><td>Jonathan</td><td>Gerente Loja</td><td>7017</td></tr>
+<tr><td>Fabiano</td><td>Sub Gerente</td><td>7015</td></tr>
+<tr><td>Kelly / Arles / Juliano</td><td>Manutenção</td><td>7069</td></tr>
+
+</table>
+
+<h2>FINANCEIRO</h2>
+
+<table>
+
+<tr><th>Nome</th><th>Cargo</th><th>Ramal</th></tr>
+
+<tr><td>Joelma</td><td>Encarregado</td><td>7016</td></tr>
+<tr><td>Solange</td><td>Encarregada</td><td>7041</td></tr>
+<tr><td>Andreia</td><td>Financeiro</td><td>7042</td></tr>
+<tr><td>Gabriel</td><td>Financeiro</td><td>7043</td></tr>
+<tr><td>Jaqueline</td><td>Financeiro</td><td>7044</td></tr>
+<tr><td>Bruna</td><td>Financeiro</td><td>7045</td></tr>
+<tr><td>Aline</td><td>Financeiro</td><td>7047</td></tr>
+<tr><td>Gabriel</td><td>Jovem Aprendiz</td><td>7046</td></tr>
+
+</table>
+
+<h2>RECEPÇÃO</h2>
+
+<table>
+
+<tr><th>Nome</th><th>Cargo</th><th>Ramal</th></tr>
+
+<tr><td>Andréa</td><td>Recepção</td><td>7064</td></tr>
+<tr><td>Andréa</td><td>Recepção</td><td>7066</td></tr>
+
+</table>
+
+<h2>RECURSOS HUMANOS</h2>
+
+<table>
+
+<tr><th>Nome</th><th>Cargo</th><th>Ramal</th></tr>
+
+<tr><td>Danielli</td><td>Diretora</td><td>7051</td></tr>
+<tr><td>Flaviane</td><td>RH</td><td>7052</td></tr>
+<tr><td>Leidiani</td><td>Supervisão CX</td><td>7091</td></tr>
+<tr><td>Juliane</td><td>Encarregada RH</td><td>7053</td></tr>
+<tr><td>Eliane Moro</td><td>Psicóloga</td><td>7055</td></tr>
+<tr><td>Heloisa</td><td>RH</td><td>7054</td></tr>
+<tr><td>Fernanda</td><td>RH</td><td>7049</td></tr>
+
+</table>
+
+<h2>TECNOLOGIA DA INFORMAÇÃO</h2>
+
+<table>
+
+<tr><th>Nome</th><th>Cargo</th><th>Ramal</th></tr>
+
+<tr><td>Toni</td><td>Gerente</td><td>7078</td></tr>
+<tr><td>André</td><td>TI</td><td>7077</td></tr>
+<tr><td>João</td><td>TI</td><td>7063</td></tr>
+<tr><td>Jefferson</td><td>TI</td><td>7079</td></tr>
+
+</table>
+
+<h2>OUTROS</h2>
+
+<table>
+
+<tr><th>Loja</th><th>Responsável</th><th>Ramal</th></tr>
+
+<tr><td>Matriz</td><td>Mateus e Cleber</td><td>7215</td></tr>
+<tr><td>Parque Verde</td><td></td><td>7315</td></tr>
+<tr><td>Floresta</td><td>Carlos e Rosangela</td><td>7115</td></tr>
+<tr><td>Tancredo</td><td>---</td><td>---</td></tr>
+<tr><td>Portí</td><td>Dario</td><td>---</td></tr>
+<tr><td>Portí Foz </td><td>Carlos e Rosangela</td><td>---</td></tr>
+</table>
+
+</div>
+
+</div>
+
+<script>
+
+function filtrar(){
+
+    let filtro = document.getElementById("pesquisa").value.toUpperCase();
+
+    let tabelas = document.querySelectorAll("table");
+
+    tabelas.forEach(function(tabela){
+
+        let linhas = tabela.querySelectorAll("tr");
+
+        for(let i = 1; i < linhas.length; i++){
+
+            let texto = linhas[i].innerText.toUpperCase();
+
+            if(texto.indexOf(filtro) > -1){
+                linhas[i].style.display = "";
+            }else{
+                linhas[i].style.display = "none";
+            }
+
+        }
+
+    });
+
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portal Supermercados Irani</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:url("canvafundo.jpg") no-repeat center center;
+    background-size:cover;
+    min-height:100vh;
+}
+
+/* ================= TOPO ================= */
+
+
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+.topo{
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+/* Barra superior */
+
+.barra-superior{
+
+    height:38px;
+
+    background:#160909;
+
+    color:#fff;
+
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+
+    gap:35px;
+
+    padding:0 40px;
+
+    font-size:15px;
+    font-weight:bold;
+
+}
+
+/* Menu */
+
+.menu-superior{
+
+    height:90px;
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(12px);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 50px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+/* Logo */
+
+.logo img{
+
+    height:72px;
+
+}
+
+/* Menu */
+
+.menu{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    color:#222;
+
+    font-size:17px;
+    font-weight:bold;
+
+    padding:12px 18px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+.menu a:hover{
+
+    background:#00A651;
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 5px 12px rgba(0,166,81,.35);
+
+}
+
+/* Botão destaque */
+
+.menu a.destaque{
+
+    background:#00A651;
+
+    color:white;
+
+}
+
+.menu a.destaque:hover{
+
+    background:#008c44;
+
+}
+
+/* Pesquisa */
+
+.pesquisa{
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.pesquisa:hover{
+
+    transform:scale(1.15);
+
+    color:#00A651;
+
+}
+
+/* Linha */
+
+.linha{
+
+    height:5px;
+
+    background:linear-gradient(90deg,#00A651,#7ED957,#00A651);
+
+}
+
+/* Responsivo */
+
+/* ================= CONTEÚDO ================= */
+
+.conteudo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+.direita{
+    width:420px;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.botao{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    height:95px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    font-size:30px;
+    font-weight:bold;
+
+    background:linear-gradient(90deg,#27c775,#d985bd);
+
+    transition:.3s;
+}
+
+.botao:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+@media(max-width:1000px){
+
+.barra-superior{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    height:auto;
+
+    padding:10px;
+
+}
+
+.menu-superior{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px;
+
+}
+
+.menu{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    margin:20px 0;
+
+}
+
+}
+
+</style>
+
+<header class="topo">
+
+    <div class="barra-superior">
+
+        <span>📞 (45) 99913-0365</span>
+
+        <span>✉ ti01@superirani.com.br</span>
+
+    </div>
+
+    <div class="menu-superior">
+
+        <div class="logo">
+
+            <a href="aplicativos.html">
+
+                <img src="LogoIrani.png" alt="Irani">
+
+            </a>
+
+        </div>
+
+        <nav class="menu">
+
+            <a href="inicio.html">🏠 Início</a>
+
+            <a href="aplicativos.html">📱 Aplicativos</a>
+
+            <a href="sobre.html">ℹ Sobre</a>
+
+            <a href="https://superirani.com.br/receitas">📰 Blog</a>
+
+            <a href="https://platform.senior.com.br/login/?redirectTo=https%3A%2F%2Fplatform.senior.com.br%2Fsenior-x%2F&tenant=superirani.com.br">
+                👤 Senior
+            </a>
+
+            <a href="http://play.radios.com.br/37591">
+                📻 Rádio
+            </a>
+
+        </nav>
+
+        <div class="pesquisa">
+
+            🔍
+
+        </div>
+
+    </div>
+
+    <div class="linha"></div>
+
+</header>
+
+</body>
+</html> 
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aplicativos - Supermercados Irani</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:url("canvafundo.jpg") no-repeat center center fixed;
+    background-size:cover;
+}
+
+/* TOPO */
+
+.barra-superior{
+    background:#120909;
+    color:white;
+    height:45px;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:40px;
+    padding:0 40px;
+    font-weight:bold;
+}
+
+.menu{
+    background:white;
+    height:90px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+}
+
+.logo img{
+    height:65px;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#0ca94d;
+}
+
+.lupa{
+    font-size:28px;
+    cursor:pointer;
+}
+
+.linha-verde{
+    height:7px;
+    background:#30c94d;
+}
+
+/* LISTA */
+
+.lista-apps{
+    max-width:1100px;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.app{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.app img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    border:3px solid #ddd;
+    background:white;
+}
+
+.info{
+    flex:1;
+}
+
+.info h2{
+    color:#12853f;
+    margin-bottom:10px;
+}
+
+.info p{
+    color:#555;
+    margin-bottom:15px;
+    line-height:1.5;
+}
+
+.botao{
+    display:inline-block;
+    background:#18a64a;
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.botao:hover{
+    background:#0e7d36;
+}
+
+@media(max-width:768px){
+
+.app{
+    flex-direction:column;
+    text-align:center;
+}
+
+.info{
+    text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+
+
+<div class="lista-apps">
+
+    <div class="app">
+        <img src="SPC.png" alt="SPC Brasil">
+        <div class="info">
+            <h2>SPC Brasil</h2>
+            <p>Consulta de crédito e informações cadastrais de clientes.</p>
+            <a class="botao" href="https://servicos.spc.org.br/spc/controleacesso/autenticacao/entry.action" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Acp.png" alt="ACP">
+        <div class="info">
+            <h2>ACP</h2>
+            <p>Associação Comercial do Paraná para consultas cadastrais.</p>
+            <a class="botao" href="https://www.scpc.inf.br/cgi-bin/spcnweb?HTML_PROGRAMA=md000008.int&HTML_IMAGEM=/spcn/imagens/logosentrada/acp.jpg&HTML_CSS=/spcn/imagens/logosentrada/acp.css&HTML_ENTIDADE=80000" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Ticket.png" alt="Ticket">
+        <div class="info">
+            <h2>Ticket</h2>
+            <p>Consulta de saldo e benefícios dos cartões Ticket.</p>
+            <a class="botao" href="https://www.ticket.com.br/meu-ticket/" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="SecretariaFazenda.png" alt="Secretaria da Fazenda">
+        <div class="info">
+            <h2>Secretaria da Fazenda</h2>
+            <p>Portal da Secretaria da Fazenda do Paraná.</p>
+            <a class="botao" href="http://www.fazenda.pr.gov.br/" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="SicrediBoleto.png" alt="Sicredi">
+        <div class="info">
+            <h2>Sicredi Boleto</h2>
+            <p>Emissão e consulta de boletos do Sicredi.</p>
+            <a class="botao" href="https://si-web.sicredi.com.br/boletoweb/BoletoWeb.servicos.Index.task" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="CooperCred.png" alt="Cooper Card">
+        <div class="info">
+            <h2>Cooper Card</h2>
+            <p>Consulta de saldo e benefícios do Cooper Card.</p>
+            <a class="botao" href="https://www.coopercard.com.br/Portal/Pagina/Saldo" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Ibge.png" alt="IBGE">
+        <div class="info">
+            <h2>IBGE</h2>
+            <p>Consulta de áreas territoriais e informações geográficas.</p>
+            <a class="botao" href="http://www.ibge.gov.br/home/geociencias/areaterritorial/area.shtm" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="GrupoCentral.png" alt="Grupo Central">
+        <div class="info">
+            <h2>Grupo Central</h2>
+            <p>Sistema de cobrança e gerenciamento financeiro.</p>
+            <a class="botao" href="https://sistema.grupocentralcobrancas.com.br/SistemaCentral/login.php" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Alelo.png" alt="Alelo">
+        <div class="info">
+            <h2>Alelo</h2>
+            <p>Consulta de saldo e benefícios Alelo.</p>
+            <a class="botao" href="https://www.meualelo.com.br/" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Sintegra.png" alt="Sintegra">
+        <div class="info">
+            <h2>Sintegra</h2>
+            <p>Consulta de inscrições estaduais de contribuintes.</p>
+            <a class="botao" href="http://www.sintegra.gov.br/" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="ReceitaFederal.png" alt="Receita Federal">
+        <div class="info">
+            <h2>Receita Federal</h2>
+            <p>Serviços e consultas da Receita Federal.</p>
+            <a class="botao" href="https://www.gov.br/receitafederal/pt-br" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="WhatsApp.png" alt="WhatsApp">
+        <div class="info">
+            <h2>WhatsApp Web</h2>
+            <p>Utilize o WhatsApp diretamente pelo navegador.</p>
+            <a class="botao" href="https://web.whatsapp.com/" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Cresol.png" alt="Cresol">
+        <div class="info">
+            <h2>Portal Card / Cresol</h2>
+            <p>Acesso ao Portal Card utilizado pela Cresol.</p>
+            <a class="botao" href="https://www.portalcard.com.br/adm/DOTNET/Entrada_Principal.aspx" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Outllok.png" alt="Outlook">
+        <div class="info">
+            <h2>Outlook Webmail</h2>
+            <p>Acesso ao e-mail corporativo.</p>
+            <a class="botao" href="https://webmail.emailexchangeonline.com/" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="EdicaoClubi.png" alt="Edição Clubi">
+        <div class="info">
+            <h2>Edição Clubi</h2>
+            <p>Painel de edição e gerenciamento do Clubi.</p>
+            <a class="botao" href="https://irani.izio.com.br/login" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Marista.png" alt="Grupo Marista">
+        <div class="info">
+            <h2>Grupo Marista</h2>
+            <p>Portal do fornecedor Grupo Marista.</p>
+            <a class="botao" href="https://portalfornecedor.grupomarista.org.br" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Marketeasy.png" alt="MarketEasy">
+        <div class="info">
+            <h2>MarketEasy</h2>
+            <p>Painel de estatísticas da MarketEasy.</p>
+            <a class="botao" href="https://estatisticas.marketeasy.store/login" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Frete.png" alt="MarketEasy Fretes">
+        <div class="info">
+            <h2>MarketEasy Fretes</h2>
+            <p>Sistema de gerenciamento de fretes.</p>
+            <a class="botao" href="https://fretes.marketeasy.store/login" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="BonusCred.png" alt="BônusCred">
+        <div class="info">
+            <h2>BônusCred</h2>
+            <p>Painel de acesso ao sistema BônusCred.</p>
+            <a class="botao" href="https://central.bonuscred.com.br/bnc/one/?c=login&a=p2" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="CredDefense.png" alt="CredDefense">
+        <div class="info">
+            <h2>CredDefense</h2>
+            <p>Consulta e gerenciamento de informações cadastrais.</p>
+            <a class="botao" href="https://www.creddefense.com/index.php/site/login" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="CadastroClubi.png" alt="Cadastro Clubi">
+        <div class="info">
+            <h2>Cadastro Clubi</h2>
+            <p>Portal de cadastro e gerenciamento de clientes Clubi.</p>
+            <a class="botao" href="https://clubi.querovantagens.com/home" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="Correios.png" alt="Correios">
+        <div class="info">
+            <h2>Correios</h2>
+            <p>Consulta de CEPs e serviços dos Correios.</p>
+            <a class="botao" href="http://www.buscacep.correios.com.br/sistemas/buscacep/buscaCep.cfm" target="_blank">Acessar Sistema</a>
+        </div>
+    </div>
+
+</div>

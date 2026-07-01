@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portal Supermercados Irani</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:url("canvafundo.jpg") no-repeat center center;
+    background-size:cover;
+    min-height:100vh;
+}
+
+/* ================= TOPO ================= */
+
+
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+.topo{
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+/* Barra superior */
+
+.barra-superior{
+
+    height:38px;
+
+    background:#160909;
+
+    color:#fff;
+
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+
+    gap:35px;
+
+    padding:0 40px;
+
+    font-size:15px;
+    font-weight:bold;
+
+}
+
+/* Menu */
+
+.menu-superior{
+
+    height:90px;
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(12px);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 50px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+/* Logo */
+
+.logo img{
+
+    height:72px;
+
+}
+
+/* Menu */
+
+.menu{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    color:#222;
+
+    font-size:17px;
+    font-weight:bold;
+
+    padding:12px 18px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+.menu a:hover{
+
+    background:#00A651;
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 5px 12px rgba(0,166,81,.35);
+
+}
+
+/* Botão destaque */
+
+.menu a.destaque{
+
+    background:#00A651;
+
+    color:white;
+
+}
+
+.menu a.destaque:hover{
+
+    background:#008c44;
+
+}
+
+/* Pesquisa */
+
+.pesquisa{
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.pesquisa:hover{
+
+    transform:scale(1.15);
+
+    color:#00A651;
+
+}
+
+/* Linha */
+
+.linha{
+
+    height:5px;
+
+    background:linear-gradient(90deg,#00A651,#7ED957,#00A651);
+
+}
+
+/* Responsivo */
+
+/* ================= CONTEÚDO ================= */
+
+.conteudo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+.direita{
+    width:420px;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.botao{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    height:95px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    font-size:30px;
+    font-weight:bold;
+
+    background:linear-gradient(90deg,#27c775,#d985bd);
+
+    transition:.3s;
+}
+
+.botao:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+@media(max-width:1000px){
+
+.barra-superior{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    height:auto;
+
+    padding:10px;
+
+}
+
+.menu-superior{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px;
+
+}
+
+.menu{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    margin:20px 0;
+
+}
+
+}
+
+</style>
+
+<header class="topo">
+
+    <div class="barra-superior">
+
+        <span>📞 (45) 99913-0365</span>
+
+        <span>✉ ti01@superirani.com.br</span>
+
+    </div>
+
+    <div class="menu-superior">
+
+        <div class="logo">
+
+            <a href="aplicativos.html">
+
+                <img src="LogoIrani.png" alt="Irani">
+
+            </a>
+
+        </div>
+
+        <nav class="menu">
+
+            <a href="inicio.html">🏠 Início</a>
+
+            <a href="aplicativos.html">📱 Aplicativos</a>
+
+            <a href="sobre.html">ℹ Sobre</a>
+
+            <a href="https://superirani.com.br/receitas">📰 Blog</a>
+
+            <a href="https://platform.senior.com.br/login/?redirectTo=https%3A%2F%2Fplatform.senior.com.br%2Fsenior-x%2F&tenant=superirani.com.br">
+                👤 Senior
+            </a>
+
+            <a href="http://play.radios.com.br/37591">
+                📻 Rádio
+            </a>
+
+        </nav>
+
+        <div class="pesquisa">
+
+            🔍
+
+        </div>
+
+    </div>
+
+    <div class="linha"></div>
+
+</header>
+
+<div class="conteudo">
+
+<div class="direita">
+
+<a href="https://platform.senior.com.br/login/?redirectTo=https%3A%2F%2Fplatform.senior.com.br%2Fsenior-x%2F&tenant=superirani.com.br" class="botao">
+PORTAL DO<br>COLABORADOR
+</a>
+
+<a href="https://www.xlz.com.br/parceiro/irani?utm_source=Comprador&utm_content=LandingPage&utm_campaign=Cadastro_1003202&utm_medium=email&utm_term=Precadastro" class="botao">
+PORTAL DO<br>FORNECEDOR
+</a>
+
+<a href="ramais.html" class="botao">
+TELEFONES |<br>RAMAIS
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

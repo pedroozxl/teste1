@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portal Supermercados Irani</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:url("canvafundo.jpg") no-repeat center center;
+    background-size:cover;
+    min-height:100vh;
+}
+
+/* ================= TOPO ================= */
+
+
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+.topo{
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+/* Barra superior */
+
+.barra-superior{
+
+    height:38px;
+
+    background:#160909;
+
+    color:#fff;
+
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+
+    gap:35px;
+
+    padding:0 40px;
+
+    font-size:15px;
+    font-weight:bold;
+
+}
+
+/* Menu */
+
+.menu-superior{
+
+    height:90px;
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(12px);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 50px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+/* Logo */
+
+.logo img{
+
+    height:72px;
+
+}
+
+/* Menu */
+
+.menu{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    color:#222;
+
+    font-size:17px;
+    font-weight:bold;
+
+    padding:12px 18px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+.menu a:hover{
+
+    background:#00A651;
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 5px 12px rgba(0,166,81,.35);
+
+}
+
+/* Botão destaque */
+
+.menu a.destaque{
+
+    background:#00A651;
+
+    color:white;
+
+}
+
+.menu a.destaque:hover{
+
+    background:#008c44;
+
+}
+
+/* Pesquisa */
+
+.pesquisa{
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.pesquisa:hover{
+
+    transform:scale(1.15);
+
+    color:#00A651;
+
+}
+
+/* Linha */
+
+.linha{
+
+    height:5px;
+
+    background:linear-gradient(90deg,#00A651,#7ED957,#00A651);
+
+}
+
+/* Responsivo */
+
+/* ================= CONTEÚDO ================= */
+
+.conteudo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+.direita{
+    width:420px;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.botao{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    height:95px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    font-size:30px;
+    font-weight:bold;
+
+    background:linear-gradient(90deg,#27c775,#d985bd);
+
+    transition:.3s;
+}
+
+.botao:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+@media(max-width:1000px){
+
+.barra-superior{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    height:auto;
+
+    padding:10px;
+
+}
+
+.menu-superior{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px;
+
+}
+
+.menu{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    margin:20px 0;
+
+}
+
+}
+
+</style>
+
+<header class="topo">
+
+    <div class="barra-superior">
+
+        <span>📞 (45) 99913-0365</span>
+
+        <span>✉ ti01@superirani.com.br</span>
+
+    </div>
+
+    <div class="menu-superior">
+
+        <div class="logo">
+
+            <a href="aplicativos.html">
+
+                <img src="LogoIrani.png" alt="Irani">
+
+            </a>
+
+        </div>
+
+        <nav class="menu">
+
+            <a href="inicio.html">🏠 Início</a>
+
+            <a href="aplicativos.html">📱 Aplicativos</a>
+
+            <a href="sobre.html">ℹ Sobre</a>
+
+            <a href="https://superirani.com.br/receitas">📰 Blog</a>
+
+            <a href="https://platform.senior.com.br/login/?redirectTo=https%3A%2F%2Fplatform.senior.com.br%2Fsenior-x%2F&tenant=superirani.com.br">
+                👤 Senior
+            </a>
+
+            <a href="http://play.radios.com.br/37591">
+                📻 Rádio
+            </a>
+
+        </nav>
+
+        <div class="pesquisa">
+
+            🔍
+
+        </div>
+
+    </div>
+
+    <div class="linha"></div>
+
+</header>
+    <script>
+
+function enviarWhats(event){
+
+    event.preventDefault();
+
+    let nome = document.getElementById("nome").value;
+    let email = document.getElementById("email").value;
+    let assunto = document.getElementById("assunto").value;
+    let mensagem = document.getElementById("mensagem").value;
+
+    let texto =
+`*Nova sugestão para o Portal Irani*
+
+👤 Nome: ${nome}
+
+📧 E-mail: ${email}
+
+📌 Assunto: ${assunto}
+
+💬 Mensagem:
+${mensagem}`;
+
+    
+    let numero = "5545999999999";
+
+    window.open(
+        "https://wa.me/" + numero + "?text=" + encodeURIComponent(texto),
+        "_blank"
+    );
+
+}
+
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aplicativo Supermercados Irani</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: url("canvafundo.jpg") no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .container a {
+            display: inline-block;
+        }
+
+        .container img {
+            width: 120px;
+            height: 120px;
+            border: 3px solid white;
+            border-radius: 50%;
+            transition: .3s;
+            background: white;
+        }
+
+        .container img:hover {
+            transform: scale(1.08);
+            border-color: #1ca64c;
+            box-shadow: 0 0 18px rgba(255, 255, 255, .8);
+        }
+
+        @media (max-width:768px) {
+            .container img {
+                width: 90px;
+                height: 90px;
+            }
+        }
+    </style>
+</head>
+
+<style>
+
+.sobre{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:60px 20px;
+
+}
+
+.card-sobre{
+
+    width:1200px;
+    max-width:95%;
+
+    background:rgba(0,0,0,.88);
+
+    border-radius:15px;
+
+    padding:50px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:60px;
+
+    color:white;
+
+    box-shadow:0 0 35px rgba(0,0,0,.5);
+
+}
+
+.lado-esquerdo{
+
+    width:45%;
+
+}
+
+.lado-esquerdo h1{
+
+    font-size:42px;
+
+    margin-bottom:30px;
+
+    line-height:1.2;
+
+}
+
+.lado-esquerdo p{
+
+    font-size:20px;
+
+    color:#ddd;
+
+    line-height:1.8;
+
+    margin-bottom:18px;
+
+}
+
+.lado-direito{
+
+    width:45%;
+
+}
+
+.lado-direito h2{
+
+    color:#45e65e;
+
+    font-size:30px;
+
+    margin-bottom:25px;
+
+}
+
+.lado-direito form{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.lado-direito input,
+.lado-direito textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#1b1b1b;
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+.lado-direito input::placeholder,
+.lado-direito textarea::placeholder{
+
+    color:#bbb;
+
+}
+
+.lado-direito textarea{
+
+    height:180px;
+
+    resize:none;
+
+}
+
+.lado-direito input:focus,
+.lado-direito textarea:focus{
+
+    border:2px solid #37d857;
+
+}
+
+.botao{
+
+    width:250px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#18a84b;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.botao:hover{
+
+    background:#13863c;
+
+    box-shadow:0 0 20px #20ff5a;
+
+    transform:translateY(-3px);
+
+}
+
+@media(max-width:900px){
+
+.card-sobre{
+
+    flex-direction:column;
+
+}
+
+.lado-esquerdo,
+.lado-direito{
+
+    width:100%;
+
+}
+
+.botao{
+
+    width:100%;
+
+}
+
+}
+
+</style>
+
+<section class="sobre">
+
+<div class="card-sobre">
+
+<div class="lado-esquerdo">
+
+<h1>SOBRE A PÁGINA DE DOCUMENTAÇÃO</h1>
+
+<p>
+Este portal foi desenvolvido para centralizar as principais ferramentas
+utilizadas pelos colaboradores dos Supermercados Irani.
+</p>
+
+<p>
+Aqui você encontrará aplicativos, sistemas internos, telefones,
+documentações, rádio e outros recursos importantes para facilitar o
+seu trabalho.
+</p>
+
+<p>
+Caso encontre algum problema ou tenha sugestões de melhorias para o
+portal, utilize o formulário ao lado. Sua opinião é muito importante
+para que possamos aprimorar continuamente esta plataforma.
+</p>
+
+</div>
+
+<div class="lado-direito">
+
+<h2>Envie sua sugestão</h2>
+
+<form onsubmit="enviarWhats(event)">
+
+<input
+type="text"
+id="nome"
+placeholder="Nome"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="E-mail"
+required>
+
+<input
+type="text"
+id="assunto"
+placeholder="Assunto"
+required>
+
+<textarea
+id="mensagem"
+placeholder="Digite sua sugestão..."
+required></textarea>
+
+<button class="botao" type="submit">
+📲 Enviar pelo WhatsApp
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
